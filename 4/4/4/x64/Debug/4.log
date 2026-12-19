@@ -1,0 +1,3 @@
+﻿  Main.c
+C:\Users\ea109\OneDrive\桌面\1217\4\4\4\Main.c(23,17): warning C4267: '=': 將 'size_t' 轉換為 'int'，資料可能遺失
+  4.vcxproj -> C:\Users\ea109\OneDrive\桌面\1217\4\4\x64\Debug\4.exe

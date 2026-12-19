@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ea109\\OneDrive\\\u684C\u9762\\1217\\2\\2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4186AA4E-57B4-439B-AA2D-1EEC2040823E}|2\\2.vcxproj|C:\\Users\\ea109\\OneDrive\\\u684C\u9762\\1217\\2\\2\\2\\Main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4186AA4E-57B4-439B-AA2D-1EEC2040823E}|2\\2.vcxproj|solutionrelative:2\\Main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.c",
+              "DocumentMoniker": "C:\\Users\\ea109\\OneDrive\\\u684C\u9762\\1217\\2\\2\\2\\Main.c",
+              "RelativeDocumentMoniker": "2\\Main.c",
+              "ToolTip": "C:\\Users\\ea109\\OneDrive\\\u684C\u9762\\1217\\2\\2\\2\\Main.c",
+              "RelativeToolTip": "2\\Main.c",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-19T02:34:36.018Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
